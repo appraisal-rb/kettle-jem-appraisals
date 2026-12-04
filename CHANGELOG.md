@@ -26,23 +26,35 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Widen `kettle-jem` runtime dependency from `~> 7.1, >= 7.1.28` to `>= 7.1.28, < 9` to support StructuredMerge 8.x alongside 7.1.x.
 
-- [kc] kettle-jem/prepare: updated 23 project files since the last release:
-  - configuration (1)
-  - dependencies (20)
-  - other (2)
-
-- [kc] kettle-jem/template: updated 23 project files since the last release:
+- [kc] kettle-jem/template: updated 51 project files since the last release:
   - code and tests (2)
-  - dependencies (5)
-  - documentation (1)
-  - other (6)
-  - workflows (9)
+  - configuration (2)
+  - dependencies (23)
+  - documentation (3)
+  - other (11)
+  - workflows (10)
+
+- kettle-jem-template-20261203-002 - Updated `CODE_OF_CONDUCT.md` and README
+  badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.
+- kettle-jem-template-20261203-004 - Development Gemfiles now pass
+  `relative_paths: true` to `nomono` (`>= 1.1.20`) so sibling `Gemfile.lock`
+  PATH remotes stay relative and checkout-independent.
+- kettle-jem-template-20261203-006 - Trimmed generated `AGENTS.md` to ~4k
+  characters by removing duplicate sections, a hardcoded local path, and
+  IDE-specific tool names.
+- kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and
+  Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
+  (with `fail-fast: false` and `Jitujoshi71/soft-fail`) so macOS runner starvation does not turn the Current MRI badge red.
 
 ### Deprecated
 
 ### Removed
 
 - WorkflowStrategyGenerator and its resolve-mode output: it grouped appraisals into obsolete supported/legacy/unsupported/ancient workflow lifecycles and was never consumed
+
+- kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
+  and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
+  Vulnerability Reporting.
 
 ### Fixed
 
