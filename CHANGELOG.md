@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.9] - 2026-12-04
+
+- TAG: [v0.1.9][0.1.9t]
+- COVERAGE: 95.44% -- 900/943 lines in 14 files
+- BRANCH COVERAGE: 83.96% -- 267/318 branches in 14 files
+- 91.46% documented
+
+### Added
+
 - Use kettle-rb's shared Ruby-series bucket range calculation.
 
 ### Changed
@@ -46,8 +65,6 @@ Please file a bug if you notice a violation of semantic versioning.
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
   (with `fail-fast: false` and `Jitujoshi71/soft-fail`) so macOS runner starvation does not turn the Current MRI badge red.
 
-### Deprecated
-
 ### Removed
 
 - WorkflowStrategyGenerator and its resolve-mode output: it grouped appraisals into obsolete supported/legacy/unsupported/ancient workflow lifecycles and was never consumed
@@ -55,10 +72,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [0.1.8] - 2026-10-22
 
@@ -335,7 +348,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20260802-001 - Devcontainer JSON files now merge as JSONC,
   preserving comments and trailing commas during template updates.
 
-[Unreleased]: https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.8...HEAD
+[Unreleased]: https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.9...HEAD
+[0.1.9]: https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.8...v0.1.9
+[0.1.9t]: https://github.com/appraisal-rb/kettle-jem-appraisals/releases/tag/v0.1.9
 [0.1.8]: https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.7...v0.1.8
 [0.1.8t]: https://github.com/appraisal-rb/kettle-jem-appraisals/releases/tag/v0.1.8
 [0.1.7]: https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.6...v0.1.7

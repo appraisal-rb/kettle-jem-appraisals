@@ -322,12 +322,12 @@ the next named bucket.</p>
       <pre class="lines">
 
 
-42
 43
-44</pre>
+44
+45</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/kettle/jem/appraisals/ruby_series_detector.rb', line 42</span>
+      <pre class="code"><span class="info file"># File 'lib/kettle/jem/appraisals/ruby_series_detector.rb', line 43</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_initialize'>initialize</span><span class='lparen'>(</span><span class='label'>resolver:</span><span class='rparen'>)</span>
   <span class='ivar'>@resolver</span> <span class='op'>=</span> <span class='id identifier rubyid_resolver'>resolver</span>
@@ -386,12 +386,12 @@ the next named bucket.</p>
       <pre class="lines">
 
 
-39
 40
-41</pre>
+41
+42</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/kettle/jem/appraisals/ruby_series_detector.rb', line 39</span>
+      <pre class="code"><span class="info file"># File 'lib/kettle/jem/appraisals/ruby_series_detector.rb', line 40</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_resolver'>resolver</span>
   <span class='ivar'>@resolver</span>
@@ -504,13 +504,13 @@ the bucket name list.</p>
       <pre class="lines">
 
 
-55
 56
 57
-58</pre>
+58
+59</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/kettle/jem/appraisals/ruby_series_detector.rb', line 55</span>
+      <pre class="code"><span class="info file"># File 'lib/kettle/jem/appraisals/ruby_series_detector.rb', line 56</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_detect'>detect</span><span class='lparen'>(</span><span class='id identifier rubyid_tier1_gems'>tier1_gems</span><span class='comma'>,</span> <span class='id identifier rubyid_tier2_gems'>tier2_gems</span><span class='comma'>,</span> <span class='label'>project_min_ruby:</span> <span class='kw'>nil</span><span class='rparen'>)</span>
   <span class='id identifier rubyid_result'>result</span> <span class='op'>=</span> <span class='id identifier rubyid_detect_with_ranges'>detect_with_ranges</span><span class='lparen'>(</span><span class='id identifier rubyid_tier1_gems'>tier1_gems</span><span class='comma'>,</span> <span class='id identifier rubyid_tier2_gems'>tier2_gems</span><span class='comma'>,</span> <span class='label'>project_min_ruby:</span> <span class='id identifier rubyid_project_min_ruby'>project_min_ruby</span><span class='rparen'>)</span>
@@ -625,7 +625,6 @@ the bucket name list.</p>
       <pre class="lines">
 
 
-71
 72
 73
 74
@@ -641,10 +640,11 @@ the bucket name list.</p>
 84
 85
 86
-87</pre>
+87
+88</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/kettle/jem/appraisals/ruby_series_detector.rb', line 71</span>
+      <pre class="code"><span class="info file"># File 'lib/kettle/jem/appraisals/ruby_series_detector.rb', line 72</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_detect_with_ranges'>detect_with_ranges</span><span class='lparen'>(</span><span class='id identifier rubyid_tier1_gems'>tier1_gems</span><span class='comma'>,</span> <span class='id identifier rubyid_tier2_gems'>tier2_gems</span><span class='comma'>,</span> <span class='label'>project_min_ruby:</span> <span class='kw'>nil</span><span class='rparen'>)</span>
   <span class='id identifier rubyid_all_min_rubies'>all_min_rubies</span> <span class='op'>=</span> <span class='id identifier rubyid_collect_min_rubies'>collect_min_rubies</span><span class='lparen'>(</span><span class='id identifier rubyid_tier1_gems'>tier1_gems</span> <span class='op'>+</span> <span class='id identifier rubyid_tier2_gems'>tier2_gems</span><span class='rparen'>)</span>
@@ -659,9 +659,9 @@ the bucket name list.</p>
   <span class='kw'>end</span>
 
   <span class='id identifier rubyid_minor_versions'>minor_versions</span> <span class='op'>=</span> <span class='id identifier rubyid_all_min_rubies'>all_min_rubies</span><span class='period'>.</span><span class='id identifier rubyid_map'>map</span> <span class='lbrace'>{</span> <span class='op'>|</span><span class='id identifier rubyid_v'>v</span><span class='op'>|</span> <span class='id identifier rubyid_minor_key'>minor_key</span><span class='lparen'>(</span><span class='id identifier rubyid_v'>v</span><span class='rparen'>)</span> <span class='rbrace'>}</span><span class='period'>.</span><span class='id identifier rubyid_uniq'>uniq</span><span class='period'>.</span><span class='id identifier rubyid_sort'>sort</span>
-  <span class='id identifier rubyid_buckets_and_ranges'>buckets_and_ranges</span> <span class='op'>=</span> <span class='id identifier rubyid_minor_versions_to_buckets_with_ranges'>minor_versions_to_buckets_with_ranges</span><span class='lparen'>(</span><span class='id identifier rubyid_minor_versions'>minor_versions</span><span class='rparen'>)</span>
+  <span class='id identifier rubyid_buckets_and_ranges'>buckets_and_ranges</span> <span class='op'>=</span> <span class='const'><span class='object_link'><a href="../../../Kettle.html" title="Kettle (module)">Kettle</a></span></span><span class='op'>::</span><span class='const'>Rb</span><span class='op'>::</span><span class='const'>RubySeriesBuckets</span><span class='period'>.</span><span class='id identifier rubyid_from_minor_versions'>from_minor_versions</span><span class='lparen'>(</span><span class='id identifier rubyid_minor_versions'>minor_versions</span><span class='rparen'>)</span>
   <span class='id identifier rubyid_buckets'>buckets</span> <span class='op'>=</span> <span class='id identifier rubyid_buckets_and_ranges'>buckets_and_ranges</span><span class='lbracket'>[</span><span class='symbol'>:buckets</span><span class='rbracket'>]</span><span class='period'>.</span><span class='id identifier rubyid_sort_by'>sort_by</span> <span class='lbrace'>{</span> <span class='op'>|</span><span class='id identifier rubyid_b'>b</span><span class='op'>|</span> <span class='id identifier rubyid_bucket_sort_key'>bucket_sort_key</span><span class='lparen'>(</span><span class='id identifier rubyid_b'>b</span><span class='rparen'>)</span> <span class='rbrace'>}</span>
-  <span class='lbrace'>{</span><span class='label'>buckets:</span> <span class='id identifier rubyid_buckets'>buckets</span><span class='comma'>,</span> <span class='label'>bucket_ranges:</span> <span class='id identifier rubyid_buckets_and_ranges'>buckets_and_ranges</span><span class='lbracket'>[</span><span class='symbol'>:ranges</span><span class='rbracket'>]</span><span class='rbrace'>}</span>
+  <span class='lbrace'>{</span><span class='label'>buckets:</span> <span class='id identifier rubyid_buckets'>buckets</span><span class='comma'>,</span> <span class='label'>bucket_ranges:</span> <span class='id identifier rubyid_buckets_and_ranges'>buckets_and_ranges</span><span class='lbracket'>[</span><span class='symbol'>:bucket_ranges</span><span class='rbracket'>]</span><span class='rbrace'>}</span>
 <span class='kw'>end</span></pre>
     </td>
   </tr>
@@ -757,7 +757,6 @@ Ruby-compatibility cutoff points.</p>
       <pre class="lines">
 
 
-101
 102
 103
 104
@@ -775,10 +774,11 @@ Ruby-compatibility cutoff points.</p>
 116
 117
 118
-119</pre>
+119
+120</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/kettle/jem/appraisals/ruby_series_detector.rb', line 101</span>
+      <pre class="code"><span class="info file"># File 'lib/kettle/jem/appraisals/ruby_series_detector.rb', line 102</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_find_seams'>find_seams</span><span class='lparen'>(</span><span class='id identifier rubyid_gem_name'>gem_name</span><span class='comma'>,</span> <span class='id identifier rubyid_versions'>versions</span><span class='rparen'>)</span>
   <span class='kw'>return</span> <span class='lbracket'>[</span><span class='rbracket'>]</span> <span class='kw'>if</span> <span class='id identifier rubyid_versions'>versions</span><span class='period'>.</span><span class='id identifier rubyid_empty?'>empty?</span>

@@ -70,7 +70,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.8...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.9...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
 
@@ -84,6 +84,65 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 
 <h3 id="security">Security</h3>
 
+<h2 id="019---2026-12-04">
+<a href="https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.8...v0.1.9">0.1.9</a> - 2026-12-04</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/appraisal-rb/kettle-jem-appraisals/releases/tag/v0.1.9">v0.1.9</a>
+</li>
+  <li>COVERAGE: 95.44% – 900/943 lines in 14 files</li>
+  <li>BRANCH COVERAGE: 83.96% – 267/318 branches in 14 files</li>
+  <li>91.46% documented</li>
+</ul>
+
+<h3 id="added-1">Added</h3>
+
+<ul>
+  <li>Use kettle-rb’s shared Ruby-series bucket range calculation.</li>
+</ul>
+
+<h3 id="changed-1">Changed</h3>
+
+<ul>
+  <li>
+    <p>Widen <code>kettle-jem</code> runtime dependency from <code>~&gt; 7.1, &gt;= 7.1.28</code> to <code>&gt;= 7.1.28, &lt; 9</code> to support StructuredMerge 8.x alongside 7.1.x.</p>
+  </li>
+  <li>[kc] kettle-jem/template: updated 51 project files since the last release:
+    <ul>
+      <li>code and tests (2)</li>
+      <li>configuration (2)</li>
+      <li>dependencies (23)</li>
+      <li>documentation (3)</li>
+      <li>other (11)</li>
+      <li>workflows (10)</li>
+    </ul>
+  </li>
+  <li>kettle-jem-template-20261203-002 - Updated <code>CODE_OF_CONDUCT.md</code> and README<br>
+badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.</li>
+  <li>kettle-jem-template-20261203-004 - Development Gemfiles now pass<br>
+<code>relative_paths: true</code> to <code>nomono</code> (<code>&gt;= 1.1.20</code>) so sibling <code>Gemfile.lock</code><br>
+PATH remotes stay relative and checkout-independent.</li>
+  <li>kettle-jem-template-20261203-006 - Trimmed generated <code>AGENTS.md</code> to ~4k<br>
+characters by removing duplicate sections, a hardcoded local path, and<br>
+IDE-specific tool names.</li>
+  <li>kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and<br>
+Windows) out of <code>.github/workflows/current.yml</code> into <code>.github/workflows/platforms.yml</code><br>
+(with <code>fail-fast: false</code> and <code>Jitujoshi71/soft-fail</code>) so macOS runner starvation does not turn the Current MRI badge red.</li>
+</ul>
+
+<h3 id="removed-1">Removed</h3>
+
+<ul>
+  <li>
+    <p>WorkflowStrategyGenerator and its resolve-mode output: it grouped appraisals into obsolete supported/legacy/unsupported/ancient workflow lifecycles and was never consumed</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261203-005 - Removed retired Tidelift funding links<br>
+and badges; <code>SECURITY.md</code> now directs vulnerability reports to GitHub Private<br>
+Vulnerability Reporting.</p>
+  </li>
+</ul>
+
 <h2 id="018---2026-10-22">
 <a href="https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.7...v0.1.8">0.1.8</a> - 2026-10-22</h2>
 
@@ -95,7 +154,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>92.13% documented</li>
 </ul>
 
-<h3 id="changed-1">Changed</h3>
+<h3 id="changed-2">Changed</h3>
 
 <ul>
   <li>
@@ -138,7 +197,7 @@ TruffleRuby workflow jobs.</li>
   <li>92.13% documented</li>
 </ul>
 
-<h3 id="changed-2">Changed</h3>
+<h3 id="changed-3">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 12 project files:
@@ -175,7 +234,7 @@ TruffleRuby workflow jobs.</li>
   <li>92.13% documented</li>
 </ul>
 
-<h3 id="added-1">Added</h3>
+<h3 id="added-2">Added</h3>
 
 <ul>
   <li>kettle-jem-template-20260913-001 - Templating now also surfaces a review<br>
@@ -186,7 +245,7 @@ dependency doesn’t support one or more of this project’s declared<br>
 engine support needs.</li>
 </ul>
 
-<h3 id="changed-3">Changed</h3>
+<h3 id="changed-4">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 14 project files:
@@ -230,7 +289,7 @@ engine support needs.</li>
   <li>92.13% documented</li>
 </ul>
 
-<h3 id="added-2">Added</h3>
+<h3 id="added-3">Added</h3>
 
 <ul>
   <li>Security floors from kettle-rb <code>Kettle::Rb::GemFloors</code> in generated per-version gemfiles for tracked gems and their tracked sub-dependencies (e.g. <code>gem "activerecord", "~&gt; 7.1.0", "&gt;= 7.1.6"</code>)</li>
@@ -240,7 +299,7 @@ engine support needs.</li>
 </li>
 </ul>
 
-<h3 id="changed-4">Changed</h3>
+<h3 id="changed-5">Changed</h3>
 
 <ul>
   <li>ActiveRecord support gemfiles take their sqlite3 requirements from kettle-rb <code>Kettle::Rb::GemDependencies</code> instead of hardcoded ranges, are written per requirement under <code>gemfiles/modular/activerecord_support/</code> (e.g. <code>v6.0.gemfile</code> for ActiveRecord 6.0–7.0), and only for the ActiveRecord versions in the matrix</li>
@@ -271,7 +330,7 @@ engine support needs.</li>
   <li>91.86% documented</li>
 </ul>
 
-<h3 id="added-3">Added</h3>
+<h3 id="added-4">Added</h3>
 
 <ul>
   <li>Generate <code>gemfiles/modular/activerecord_support.gemfile</code> (sqlite3 1.4.x) and <code>activerecord_support_modern.gemfile</code> (sqlite3 &gt;= 2.1) with JRuby JDBC adapter blocks when <code>activerecord</code> is a tier1 gem, and wire the matching one into each generated appraisal by ActiveRecord version; opt out with <code>appraisal_matrix.activerecord_support: false</code>.</li>
@@ -296,7 +355,7 @@ engine support needs.</li>
   <li>89.55% documented</li>
 </ul>
 
-<h3 id="changed-5">Changed</h3>
+<h3 id="changed-6">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 10 project files:
@@ -325,7 +384,7 @@ engine support needs.</li>
   <li>89.55% documented</li>
 </ul>
 
-<h3 id="changed-6">Changed</h3>
+<h3 id="changed-7">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 24 project files:
@@ -359,7 +418,7 @@ engine support needs.</li>
   <li>89.55% documented</li>
 </ul>
 
-<h3 id="added-4">Added</h3>
+<h3 id="added-5">Added</h3>
 
 <ul>
   <li>
@@ -374,7 +433,7 @@ before generated docs are refreshed.</li>
 RSpec helpers provided by <code>kettle-test</code>.</li>
 </ul>
 
-<h3 id="changed-7">Changed</h3>
+<h3 id="changed-8">Changed</h3>
 
 <ul>
   <li>The <code>kettle-jem-appraisals</code> executable now supports <code>-v</code> / <code>--version</code> and<br>
