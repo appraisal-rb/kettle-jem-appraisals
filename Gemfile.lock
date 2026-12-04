@@ -10,7 +10,7 @@ GIT
 PATH
   remote: .
   specs:
-    kettle-jem-appraisals (0.1.8)
+    kettle-jem-appraisals (0.1.9)
       kettle-jem (>= 7.1.28, < 9)
       kettle-rb (~> 0.1, >= 0.1.19)
       version_gem (~> 1.1, >= 1.1.17)
@@ -24,7 +24,7 @@ GEM
       version_gem (~> 1.1, >= 1.1.17)
     ansi (1.6.1)
       logger
-    appraisal2 (3.2.6)
+    appraisal2 (3.2.7)
       bundler (>= 1.17.3)
       rake (>= 10)
       thor (>= 0.14)
@@ -624,7 +624,7 @@ PLATFORMS
 DEPENDENCIES
   addressable (>= 2.10.0, < 3)
   anonymous_loader (~> 0.1, >= 0.1.5)
-  appraisal2 (~> 3.2, >= 3.2.6)
+  appraisal2 (~> 3.2, >= 3.2.7)
   appraisal2-rubocop (~> 1.0, >= 1.0.5)
   benchmark (~> 0.5, >= 0.5.0)
   bundler-audit (~> 0.9.3)
@@ -675,7 +675,7 @@ CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   anonymous_loader (0.1.5) sha256=c96a4a1b5f49f320037fae63e931ac15b3823686e4f0ee6f24f75a0ade4227cb
   ansi (1.6.1) sha256=0465a830a375a15f513096d7bbc1ff9fd49e5db94b6c598e5c25e63d1f3e55a9
-  appraisal2 (3.2.6) sha256=6664d2404b9fe160dfbbed4dd9b78e7b9146402bc3468ff92ba78c1878bc318a
+  appraisal2 (3.2.7) sha256=78f15c09a5feacf987128e12d5a85c1549c85b645e8b86819040a2da33cc39d8
   appraisal2-rubocop (1.0.5) sha256=91db38e8585dc2b07491eee6c288764511a6c6a0a5d06c339c91ab6a4164bea8
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
   ast-crispr (7.1.22) sha256=aa4c6f227ef618934a8a12618135fd4d9a50e0766607f61b8cbf4af1f4f477de
@@ -729,7 +729,7 @@ CHECKSUMS
   kettle-family (1.3.64) sha256=2eb5c44b7996432278611d86b2da9d968d319e77f787eb95ea6a83ce9fc5eece
   kettle-gha-pins (0.3.23) sha256=7892988278cc73ee8a9c37519b83f58602dc6ac5aaa6afb46006cd79278c9773
   kettle-jem (7.1.45) sha256=3a2cb248e30eca696912115ec7bb9f91a8ad6438219056c058042c652172ddae
-  kettle-jem-appraisals (0.1.8)
+  kettle-jem-appraisals (0.1.9)
   kettle-ndjson (0.1.27) sha256=9cdd920064877e19e976e86e9331d050173c6a476b38c31d86cb6b39b95da0a5
   kettle-rb (0.1.24) sha256=7dba15e50c51f9555f7d6d3e0f5da1fd25b69d66aba95b8eebb3e2887390ad05
   kettle-soup-cover (3.0.19) sha256=a993dd924d9d60e2b58f52836a51f362e3ab1fa31bf877210476ce1243d4b7c4
