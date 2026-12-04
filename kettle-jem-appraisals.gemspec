@@ -106,7 +106,7 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   # Utilities
-  spec.add_dependency("kettle-jem", "~> 7.1", ">= 7.1.28")
+  spec.add_dependency("kettle-jem", ">= 7.1.28", "< 9")
   spec.add_dependency("kettle-rb", "~> 0.1", ">= 0.1.19")                 # ruby >= 1.8.7, security floors, dependencies, and Ruby-series buckets
   spec.add_dependency("version_gem", "~> 1.1", ">= 1.1.17")              # ruby >= 2.2.0
 

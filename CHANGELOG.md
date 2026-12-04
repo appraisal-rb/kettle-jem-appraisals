@@ -24,6 +24,8 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+- Widen `kettle-jem` runtime dependency from `~> 7.1, >= 7.1.28` to `>= 7.1.28, < 9` to support StructuredMerge 8.x alongside 7.1.x.
+
 - [kc] kettle-jem/prepare: updated 23 project files since the last release:
   - configuration (1)
   - dependencies (20)
