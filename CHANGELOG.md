@@ -22,14 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 13 project files since the last release:
-  - dependencies (9)
-  - documentation (1)
-  - other (3)
-
-- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
-  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
-
 ### Deprecated
 
 ### Removed
@@ -37,6 +29,23 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.1.10] - 2026-12-04
+
+- TAG: [v0.1.10][0.1.10t]
+- COVERAGE: 95.44% -- 900/943 lines in 14 files
+- BRANCH COVERAGE: 83.96% -- 267/318 branches in 14 files
+- 91.46% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 13 project files since the last release:
+  - dependencies (9)
+  - documentation (1)
+  - other (3)
+
+- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
+  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
 
 ## [0.1.9] - 2026-12-04
 
@@ -356,7 +365,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20260802-001 - Devcontainer JSON files now merge as JSONC,
   preserving comments and trailing commas during template updates.
 
-[Unreleased]: https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.9...HEAD
+[Unreleased]: https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.10...HEAD
+[0.1.10]: https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.9...v0.1.10
+[0.1.10t]: https://github.com/appraisal-rb/kettle-jem-appraisals/releases/tag/v0.1.10
 [0.1.9]: https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.8...v0.1.9
 [0.1.9t]: https://github.com/appraisal-rb/kettle-jem-appraisals/releases/tag/v0.1.9
 [0.1.8]: https://github.com/appraisal-rb/kettle-jem-appraisals/compare/v0.1.7...v0.1.8
