@@ -1,31 +1,4 @@
 {
-  "- code and tests (1)\n- dependencies (2)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        105,
-        207
-      ]
-    }
-  ],
-  "- code and tests (2)\n- dependencies (2)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        80,
-        137
-      ]
-    }
-  ],
-  "- dependencies (2)\n- documentation (1)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        81,
-        138
-      ]
-    }
-  ],
   "if respond_to?(:generator_only)\ngenerator_only do": [
     {
       "file": "Appraisal.root.gemfile",
