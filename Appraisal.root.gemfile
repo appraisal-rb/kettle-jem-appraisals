@@ -21,7 +21,11 @@ if respond_to?(:generator_only)
       eval_gemfile "gemfiles/modular/templating.gemfile"
     end
   end
+elsif ENV.fetch("K_JEM_TEMPLATING", "false").casecmp("true").zero? ||
+    !ENV.fetch("STRUCTUREDMERGE_DEV", "").strip.empty?
+  eval_gemfile "gemfiles/modular/templating.gemfile"
 end
+
 # The style toolchain includes dependencies that require Ruby 3.3 or newer.
 if Gem::Version.new(RUBY_VERSION) >= Gem::Version.new("3.3")
   if respond_to?(:generator_only)

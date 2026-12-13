@@ -30,11 +30,16 @@ Follow these instructions:
 8. Create new Pull Request.
 9. Announce it in the project tag on [RubyForum][✉️ruby-forum] or the org channel on [Discord][✉️discord-invite]!
 
-### AI-assisted contributions
+## OS platform CI branches
 
-AI-assisted PRs are welcome as long as you review the diff, run the test suite, and comply with the DCO above.
-This repository ships an `AGENTS.md` with project conventions and is actively developed using [Cloudroom][🖇cloudroom].
-If you want to try Cloudroom, signing up with [my referral link][🖇cloudroom] supports ongoing maintenance of this project at no extra cost to you.
+Pull requests run Linux workflows by default. macOS workflows are available by
+branch naming convention so ordinary PRs do not spend CI time on second-tier OS
+platforms.
+
+- Use a branch named `macos/*` or `platforms/*` to run macOS workflows for a
+  pull request.
+
+Pushes to the default branch continue to run the configured platform workflows.
 
 ## Executables vs Rake tasks
 
@@ -301,4 +306,3 @@ reconciliation.
 [✉️discord-invite-img]: https://img.shields.io/discord/1373797679469170758?style=flat&logo=discord
 [✉️ruby-forum]: https://www.rubyforum.org/tag/appraisal-rb
 [✉️ruby-forum-img]: https://img.shields.io/discourse/topics?server=https%3A%2F%2Fwww.rubyforum.org&style=flat&logo=discourse&label=Ruby%20Users%20Forum
-[🖇cloudroom]: https://go.cloudroom.dev/u9f53f181a
