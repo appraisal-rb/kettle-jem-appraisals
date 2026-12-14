@@ -778,7 +778,7 @@ Thanks for RTFM. ☺️
 | Homepage | https://github.com/appraisal-rb/kettle-jem-appraisals |
 | Source | https://github.com/appraisal-rb/kettle-jem-appraisals |
 | License | `AGPL-3.0-only` |
-| Funding | https://github.com/sponsors/pboling, https://ko-fi.com/pboling, https://liberapay.com/pboling/donate, https://opencollective.com/appraisal-rb, https://opencollective.com/kettle-dev, https://thanks.dev/u/gh/pboling, https://www.buymeacoffee.com/pboling |
+| Funding | https://github.com/sponsors/pboling, https://ko-fi.com/pboling, https://liberapay.com/pboling/donate, https://opencollective.com/appraisal-rb, https://thanks.dev/u/gh/pboling, https://www.buymeacoffee.com/pboling |
 
 <!-- kettle-jem:metadata:end -->
 

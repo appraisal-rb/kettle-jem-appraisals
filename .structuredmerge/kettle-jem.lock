@@ -334,7 +334,7 @@ files:
   ".github/FUNDING.yml":
     recipe: template_source_application_github_FUNDING_yml
     action: write
-    dest_sha256: dd63555749afb789a3c330939564f9f6a77a73208614ed64c1c2426f0a41b8bb
+    dest_sha256: 0f82dc6c46fd8725b2d8e1db11536069278356ccee121b517e03ffb66c825888
     input_fingerprint: 2c8167021a550efebf7dad0e63097f2320418ddb31ed20f1b6f34ab006a2e400
     template_sources:
     - ".github/FUNDING.yml.example"
@@ -572,7 +572,7 @@ files:
   CHANGELOG.md:
     recipe: template_source_application_CHANGELOG_md
     action: write
-    dest_sha256: 658d2cfcca724acd9b937a88cb7675f77affc4501607527d8a47f88cd1f21709
+    dest_sha256: 78867b1f2e89a5e1a1e81eac18638d1b5841a6b7dddfdf9af413940613527dc0
     input_fingerprint: a3b635104e1d53a41f7bc429a37d3d64bba4034416cb5edc0a6d7244af0e2bdd
     template_sources:
     - CHANGELOG.md.example
