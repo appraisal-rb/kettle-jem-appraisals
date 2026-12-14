@@ -1,5 +1,5 @@
 {
-  "kettle-jem-appraisals.gemspec:4101524378": [
+  "kettle-jem-appraisals.gemspec:4100465947": [
     [19, 32, 10, "Gemspec/RequiredRubyVersion: `required_ruby_version` and `TargetRubyVersion` (3.2, which may be specified in .rubocop.yml) should be equal.", 3888670706]
   ]
 }
