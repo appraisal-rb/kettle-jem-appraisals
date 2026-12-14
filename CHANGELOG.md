@@ -24,11 +24,11 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 36 project files since the last release:
+- [kc] kettle-jem/template: updated 37 project files since the last release:
   - code and tests (1)
   - dependencies (26)
   - documentation (2)
-  - other (6)
+  - other (7)
   - workflows (1)
 
 - kettle-jem-template-20261206-001 - The modular templating Gemfile now admits `tree_sitter_language_pack` 2.x
